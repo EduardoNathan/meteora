@@ -1,0 +1,31 @@
+.divs-facilidades {
+    width: 325px;
+}
+
+.texto-menor {
+    
+}
+
+.div-novidades {
+    width: 325px;
+}
+
+.btn.btn-primary.botao-lilas {
+  background-color: #9353FF !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+.verde-limao {
+    color: #DAFF01;
+}
+
+.posicao{
+    top: 40%;
+}
+
+@media(max-width: 767px){
+    .posicao{
+        top:60%;
+    }
+}
